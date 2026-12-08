@@ -35,7 +35,7 @@ By registering, every Team Member agrees to follow these rules. Team Captains mu
 
 Eight teams play the Main Event: four invited by UKIC and the winners of four open qualifiers.
 
-![Tournament structure](tournament-structure.png)
+![Tournament structure](https://media.discordapp.net/attachments/928626816091041792/1579904073992245248/tournament-structure.png?ex=6b1987d4&is=6b183654&hm=d56f2ecef08d55d48745b5835829451d684d325e4d05f02fbb108c946b658805&format=webp&quality=lossless&width=2048&height=936)
 
 Each quarter-final pairs an invited team with a qualifier winner, drawn at random (2.3).
 
