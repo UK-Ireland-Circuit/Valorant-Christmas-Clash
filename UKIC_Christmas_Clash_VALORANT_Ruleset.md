@@ -1,22 +1,5 @@
 # UKIC Christmas Clash VALORANT Ruleset
 
-## Contents
-
-1. [Introduction & Definitions](#1-introduction--definitions)
-2. [Tournament Structure](#2-tournament-structure)
-3. [Player Eligibility](#3-player-eligibility)
-4. [Teams & Rosters](#4-teams--rosters)
-5. [Match Setup](#5-match-setup)
-6. [During the Match](#6-during-the-match)
-7. [Bugs, Exploits & Reviews](#7-bugs-exploits--reviews)
-8. [Results & Forfeits](#8-results--forfeits)
-9. [Broadcast, Streaming & Media](#9-broadcast-streaming--media)
-10. [Integrity & Verification](#10-integrity--verification)
-11. [Player Conduct](#11-player-conduct)
-12. [Penalties](#12-penalties)
-13. [Prizing](#13-prizing)
-14. [General Provisions](#14-general-provisions)
-
 ## 1. Introduction & Definitions
 
 These rules apply to every player, coach and team in the UKIC Christmas Clash, run by UKIC (UK & Ireland Circuit).
